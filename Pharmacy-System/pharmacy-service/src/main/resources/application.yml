@@ -1,0 +1,27 @@
+logging:
+    level:
+        com:
+            medical:
+                service: TRACE
+        org:
+            hibernate:
+                SQL: DEBUG
+                type:
+                    descriptor:
+                        sql: TRACE
+        root: INFO
+server:
+    port: 8081
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    hostname: localhost
+    prefer-ip-address: false
+    instance-id: localhost:${server.port}
+spring:
+    application:
+        name: pharmacy-service
+    config:
+      import: optional:configserver:http://localhost:8888
