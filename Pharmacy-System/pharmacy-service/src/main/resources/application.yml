@@ -30,15 +30,3 @@ management:
     web:
       exposure:
         include: refresh
-
-resilience4j:
-  circuitbreaker:
-    instances:
-      warehouseCB:
-        failure-rate-threshold: 50
-        wait-duration-in-open-state: 20s
-        sliding-window-type: COUNT_BASED
-        sliding-window-size: 4
-        minimum-number-of-calls: 4
-        permitted-number-of-calls-in-half-open-state: 2
-        automatic-transition-from-open-to-half-open-enabled: true
