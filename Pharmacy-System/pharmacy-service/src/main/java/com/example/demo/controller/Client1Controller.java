@@ -2,7 +2,7 @@ package com.example.demo.controller;
 
 import com.example.demo.dto.apiresponse.ApiResponse;
 import com.example.demo.dto.client1.Client1DTO;
-import com.example.demo.dto.client2.Client2DTO;
+import com.example.demo.dto.warehouse.warehouseDTO;
 import com.example.demo.service.IClient1Service;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
@@ -24,10 +24,4 @@ public class Client1Controller {
         return ResponseEntity.ok(ApiResponse.success(200, dto, "Client1 want to say something"));
     }
 
-    @GetMapping("/client2")
-    public ResponseEntity<ApiResponse<Client2DTO>> client2Hello() {
-        Client2DTO dto = new Client2DTO();
-        dto.setMessage(client1Service.client2Hello());
-        return ResponseEntity.ok(ApiResponse.success(200, dto, "Client2 want to say something"));
-    }
 }
