@@ -2,7 +2,6 @@ package com.example.demo.controller;
 
 import com.example.demo.dto.apiresponse.ApiResponse;
 import com.example.demo.dto.client1.Client1DTO;
-import com.example.demo.dto.warehouse.warehouseDTO;
 import com.example.demo.service.IClient1Service;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
